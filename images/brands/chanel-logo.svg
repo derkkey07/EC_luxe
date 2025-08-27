@@ -1,0 +1,38 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="chanelGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#333333;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 背景円 -->
+  <circle cx="100" cy="100" r="90" fill="white" stroke="#000" stroke-width="2"/>
+  
+  <!-- CHANEL テキスト -->
+  <text x="100" y="85" font-family="serif" font-size="24" font-weight="bold" text-anchor="middle" fill="url(#chanelGradient)">CHANEL</text>
+  
+  <!-- 装飾的な要素 -->
+  <g stroke="#000" stroke-width="1.5" fill="none" opacity="0.8">
+    <!-- 上部の装飾 -->
+    <path d="M60 60 Q 100 50 140 60"/>
+    <path d="M70 70 Q 100 65 130 70"/>
+    
+    <!-- 下部の装飾 -->
+    <path d="M60 140 Q 100 150 140 140"/>
+    <path d="M70 130 Q 100 135 130 130"/>
+    
+    <!-- 左右の装飾 -->
+    <path d="M60 80 Q 50 100 60 120"/>
+    <path d="M140 80 Q 150 100 140 120"/>
+  </g>
+  
+  <!-- 中央の装飾的な要素 -->
+  <g fill="#000" opacity="0.6">
+    <circle cx="100" cy="100" r="3"/>
+    <circle cx="85" cy="100" r="2"/>
+    <circle cx="115" cy="100" r="2"/>
+    <circle cx="100" cy="85" r="2"/>
+    <circle cx="100" cy="115" r="2"/>
+  </g>
+</svg>

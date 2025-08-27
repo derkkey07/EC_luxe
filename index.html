@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE FASHION - 高級ファッションブランドの公式オンラインストア</title>
+    <meta name="description" content="世界のトップブランドが集う高級ファッションの殿堂。シャネル、ディオール、エルメスなど、厳選されたブランドの最新コレクションをお届けします。">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white font-sans">
+    <!-- ヘッダー -->
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <!-- トップバー -->
+        <div class="bg-black text-white text-center py-2 text-sm">
+            <span>全国一律送料無料 | 1会計税込50,000円以上</span>
+        </div>
+        
+        <!-- メインヘッダー -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- ロゴ -->
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-gradient-to-r from-purple-800 to-pink-600 rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-2xl">L</span>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-serif font-bold text-gray-900">LUXE FASHION</div>
+                        <div class="text-xs text-gray-600">Official Online Store</div>
+                    </div>
+                </div>
+                
+                <!-- ナビゲーション -->
+                <nav class="hidden lg:flex space-x-8">
+                    <a href="#brands" class="text-gray-700 hover:text-purple-600 transition-colors font-medium nav-link">ブランド</a>
+                    <a href="#new-arrivals" class="text-gray-700 hover:text-purple-600 transition-colors font-medium nav-link">新着商品</a>
+                    <a href="#collections" class="text-gray-700 hover:text-purple-600 transition-colors font-medium nav-link">コレクション</a>
+                    <a href="#magazine" class="text-gray-700 hover:text-purple-600 transition-colors font-medium nav-link">マガジン</a>
+                    <a href="#about" class="text-gray-700 hover:text-purple-600 transition-colors font-medium nav-link">会社概要</a>
+                    <a href="#contact" class="text-gray-700 hover:text-purple-600 transition-colors font-medium nav-link">お問い合わせ</a>
+                </nav>
+                
+                <!-- ユーザーメニュー -->
+                <div class="flex items-center space-x-4">
+                    <a href="#search" class="text-gray-700 hover:text-purple-600 transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </a>
+                    <a href="#account" class="text-gray-700 hover:text-purple-600 transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                        </svg>
+                    </a>
+                    <a href="#cart" class="text-gray-700 hover:text-purple-600 transition-colors relative">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-2.5 5M7 13l2.5 5m6-5v6a2 2 0 01-2 2H9a2 2 0 01-2-2v-6m8 0V9a2 2 0 00-2-2H9a2 2 0 00-2 2v4.01"></path>
+                        </svg>
+                        <span class="absolute -top-2 -right-2 bg-purple-600 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center cart-badge">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- セクションの読み込み -->
+    <div id="sections-container">
+        <!-- 各セクションはJavaScriptで動的に読み込まれます -->
+    </div>
+
+    <!-- フッター -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-r from-purple-800 to-pink-600 rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold text-2xl">L</span>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-serif font-bold">LUXE FASHION</div>
+                            <div class="text-sm text-gray-400">Official Online Store</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        世界のトップブランドが集う高級ファッションの殿堂。
+                        厳選されたブランドの最新コレクションをお届けします。
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">商品を探す</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">ブランドから探す</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">アイテムから探す</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">限定商品</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">人気ランキング</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">会員メニュー</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">お気に入りアイテム</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">お買物履歴</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">会員基本情報</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">お問い合わせ</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 LUXE FASHION. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

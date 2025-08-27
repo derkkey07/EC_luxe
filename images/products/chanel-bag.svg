@@ -1,0 +1,55 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bagGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A0522D;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- バッグの本体 -->
+  <rect x="100" y="80" width="200" height="150" rx="15" fill="url(#bagGradient)" stroke="#654321" stroke-width="3"/>
+  
+  <!-- バッグの上部（フラップ） -->
+  <rect x="100" y="80" width="200" height="40" rx="15" fill="url(#bagGradient)" stroke="#654321" stroke-width="3"/>
+  
+  <!-- バッグの持ち手 -->
+  <rect x="150" y="60" width="100" height="8" rx="4" fill="url(#goldGradient)" stroke="#B8860B" stroke-width="1"/>
+  
+  <!-- シャネルのロゴ -->
+  <g fill="url(#goldGradient)" stroke="#B8860B" stroke-width="1">
+    <circle cx="200" cy="120" r="15" fill="none"/>
+    <text x="200" y="125" font-family="serif" font-size="12" font-weight="bold" text-anchor="middle" fill="url(#goldGradient)">C</text>
+  </g>
+  
+  <!-- バッグの装飾的なステッチ -->
+  <g stroke="#654321" stroke-width="1" opacity="0.6" fill="none">
+    <line x1="120" y1="100" x2="280" y2="100"/>
+    <line x1="120" y1="110" x2="280" y2="110"/>
+    <line x1="120" y1="120" x2="280" y2="120"/>
+    <line x1="120" y1="130" x2="280" y2="130"/>
+    <line x1="120" y1="140" x2="280" y2="140"/>
+    <line x1="120" y1="150" x2="280" y2="150"/>
+    <line x1="120" y1="160" x2="280" y2="160"/>
+    <line x1="120" y1="170" x2="280" y2="170"/>
+    <line x1="120" y1="180" x2="280" y2="180"/>
+    <line x1="120" y1="190" x2="280" y2="190"/>
+    <line x1="120" y1="200" x2="280" y2="200"/>
+    <line x1="120" y1="210" x2="280" y2="210"/>
+    <line x1="120" y1="220" x2="280" y2="220"/>
+  </g>
+  
+  <!-- バッグの角の装飾 -->
+  <g fill="url(#goldGradient)" stroke="#B8860B" stroke-width="1">
+    <circle cx="115" cy="95" r="3"/>
+    <circle cx="285" cy="95" r="3"/>
+    <circle cx="115" cy="215" r="3"/>
+    <circle cx="285" cy="215" r="3"/>
+  </g>
+  
+  <!-- 影 -->
+  <ellipse cx="200" cy="280" rx="180" ry="20" fill="rgba(0,0,0,0.1)"/>
+</svg>

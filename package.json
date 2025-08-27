@@ -1,0 +1,22 @@
+{
+  "name": "luxe-fashion-site",
+  "version": "1.0.0",
+  "description": "LUXE FASHION - 高級ファッションECサイト",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "build": "echo 'Static site - no build required'",
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "fashion",
+    "luxury",
+    "ecommerce",
+    "website"
+  ],
+  "author": "Web Build Cavi",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
